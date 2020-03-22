@@ -1,4 +1,4 @@
-# Web Structures
+
     $(WEB_ROOT)/
 > Print out the most recent inference image and person count values. (index.php)
 
